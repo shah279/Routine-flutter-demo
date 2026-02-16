@@ -141,8 +141,8 @@ To evaluate responsiveness and transition smoothness on iPad:
 
 Add two recordings to the repo:
 
-- `docs/videos/ipad.mp4` (iPad split view / responsiveness)
-- `docs/videos/mobile.mp4` (phone flow)
+- `docs/videos/ipad.gif` (iPad split view / responsiveness)
+- `docs/videos/mobile.gif` (phone flow)
 
 ## Demo (GIF)
 
