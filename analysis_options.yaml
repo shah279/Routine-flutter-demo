@@ -1,0 +1,62 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+  exclude:
+    - build/**
+
+linter:
+  rules:
+    # --- Core correctness & safety ---
+    avoid_print: true
+    prefer_final_locals: true
+    cancel_subscriptions: true
+    use_super_parameters: true
+    use_build_context_synchronously: true
+
+    # --- Async & API safety ---
+    always_declare_return_types: true
+    unawaited_futures: true
+    discarded_futures: true
+    await_only_futures: true
+    prefer_void_to_null: true
+
+    # --- Type safety (pairs with strict-inference) ---
+    avoid_dynamic_calls: true
+    type_annotate_public_apis: true
+
+    # --- Performance & widgets ---
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    avoid_unnecessary_containers: true
+    sized_box_for_whitespace: true
+    avoid_redundant_argument_values: true
+
+    # --- Streams / resources ---
+    close_sinks: true
+
+    # --- Structure & naming (from screenshot) ---
+    avoid_empty_else: true
+    camel_case_types: true
+    file_names: true
+    directives_ordering: true
+    sort_constructors_first: true
+    library_prefixes: true
+    implementation_imports: true
+    prefer_typing_uninitialized_variables: true
+
+    # --- Safety & logic ---
+    empty_catches: true
+    control_flow_in_finally: true
+
+    # --- Readability & cleanup ---
+    unnecessary_brace_in_string_interps: true
+    unnecessary_getters_setters: true
+
+    # --- Style / formatting ---
+    require_trailing_commas: true
+    sort_child_properties_last: true
+    prefer_single_quotes: true
+    lines_longer_than_80_chars: false
